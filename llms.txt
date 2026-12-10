@@ -1,19 +1,24 @@
-# Shield Guard
+# WaveGuard
 
-> Shield Guard is a family of security projects by Aharon the gamer (Israel): Shield GuardAC (a FiveM anti-cheat), WaveGuard Security Bot (a Discord security bot) and Shield Guard Web (free online security tools). Written in Hebrew and English.
+> WaveGuard is a family of security products for FiveM (GTA V roleplay) servers and Discord communities, built by Aharon the gamer in Israel. The main product is WaveGuard AC, a server-side anti-cheat for FiveM. The sites are in Hebrew and English.
 
-## Projects
-- [Shield GuardAC](https://www.waveguardac.com/): anti-cheat for FiveM servers with a live admin panel, remote settings, hardware-based bans, a real-time detection log, and selectable in-game language.
-- [WaveGuard Security Bot](https://bot.waveguardac.com/): a Discord security bot with anti-nuke, anti-raid, entry gate, quarantine, automod, verification, welcome messages and moderation.
-- [Shield Guard Web (Hub)](https://www.waveguardac.com/hub/): free tools, no sign-up: file scanner, link check, scam-message check, FiveM resource scanner, game-mod scanner, image/video/QR check, website check, mail headers check, email leak check, password check, password generator, and an encrypted vault that runs in the browser.
-- [Link Scan browser extension](https://www.waveguardac.com/hub/#ext): warns locally before opening look-alike or scam-style links, and scans a link on right-click.
+WaveGuard AC is not WaveShield and not FiveGuard. Those are different anti-cheats from other developers.
 
-## Legal and contact
-- [Terms of use](https://www.waveguardac.com/hub/terms/)
-- [Privacy policy](https://www.waveguardac.com/hub/privacy/)
-- [Source overview on GitHub](https://github.com/aharonthegamer4-png/Shield-Guard)
-- [Discord community and support](https://discord.gg/YjHkkwr5dD)
+## WaveGuard AC (FiveM anti-cheat)
+- Site: https://www.waveguardac.com/
+- Web panel: https://www.waveguardac.com/panel/ (demo with sample data: https://www.waveguardac.com/demo/)
+- What it does: catches Lua menus and executors, god mode, noclip, teleports, weapon and money spawning, vehicle and entity spawning, mass griefing (spawning NPC armies, cages, launching cars at players), aimbot and silent aim, explosion and event abuse, and attempts to stop the anti-cheat itself.
+- How it works: the checks run on the server, so a cheat on the player's PC can't simply turn them off. A watchdog resource restarts the anti-cheat if someone stops it.
+- Each detection has its own setting in the web panel: off, log, kick or ban. Server owners control every punishment.
+- Bans are tied to hardware identifiers, with a shared ban list across servers. Every detection appears in the panel and on Discord with player details, location, screenshots and a video clip.
+- Works with ESX, QBCore, QBox and standalone servers. Updates install with one console command (`wg update`).
+- Pricing: monthly subscription or a one-time lifetime license. Payments go through Paddle.
 
-## Notes
-- Shield Guard Web is not an antivirus: no findings does not mean a file is safe.
-- Files and text checked on Shield Guard Web are analysed in memory and not stored.
+## Other products
+- [WaveGuard Security Bot](https://bot.waveguardac.com/): Discord security bot with anti-nuke, anti-raid, entry gate, quarantine, automod, verification and moderation.
+- [WaveGuard Web](https://hub.waveguardac.com/): free online tools, no sign-up: file scanner, link check, scam-message check, FiveM resource scanner, website check, password check and generator.
+- [WaveGuard PC Checker](https://checker.waveguardac.com/): checks a player's PC for cheat software when a server asks for it.
+
+## Contact
+- [Discord community and support](https://discord.gg/PtCnHapCuH)
+- [Terms of use](https://www.waveguardac.com/terms.html)
